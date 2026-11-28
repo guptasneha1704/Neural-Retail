@@ -1,0 +1,6 @@
+index,Step,Lines,Value_GBP,% of gross sales
+0,Gross sales (all sale lines),1007913.0,20476260.448,100.0
+1,Less: credit notes matched to an original sale,16222.0,-782045.9500000001,-3.819281123064567
+2,Less: credit notes with no identifiable original sale,3014.0,-680378.23,-3.322766047676715
+3,Bad-debt / negative-price adjustments,5.0,-158676.13999999998,-0.7749273379431866
+4,Net revenue per ledger,,18855160.128,92.08302549131552

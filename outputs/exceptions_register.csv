@@ -1,0 +1,256 @@
+Invoice,InvoiceDate,CustomerID,StockCode,Description,Quantity,Price,LineValue,Test,Detail
+496115,2010-01-29 11:04:00,17949,M,Manual,1,8985.6,8985.6,Large sale fully reversed by credit note,0.0 days to reversal
+501766,2010-03-19 11:35:00,15760,M,Manual,1,6958.17,6958.17,Large sale fully reversed by credit note,0.0 days to reversal
+501768,2010-03-19 11:45:00,15760,M,Manual,1,6958.17,6958.17,Large sale fully reversed by credit note,0.0 days to reversal
+502263,2010-03-23 15:22:00,12918,M,Manual,1,10953.5,10953.5,Large sale fully reversed by credit note,0.0 days to reversal
+524159,2010-09-27 16:12:00,14063,M,Manual,1,10468.8,10468.8,Large sale fully reversed by credit note,7.8 days to reversal
+530715,2010-11-04 11:36:00,15838,84347,ROTATING SILVER ANGELS T-LIGHT HLDR,9360,1.69,15818.4,Large sale fully reversed by credit note,28.1 days to reversal
+540815,2011-01-11 12:55:00,15749,21108,FAIRY CAKE FLANNEL ASSORTED COLOUR,3114,2.1,6539.400000000001,Large sale fully reversed by credit note,97.0 days to reversal
+541431,2011-01-18 10:01:00,12346,23166,MEDIUM CERAMIC TOP STORAGE JAR,74215,1.04,77183.6,Large sale fully reversed by credit note,0.0 days to reversal
+581483,2011-12-09 09:15:00,16446,23843,"PAPER CRAFT , LITTLE BIRDIE",80995,2.08,168469.6,Large sale fully reversed by credit note,0.0 days to reversal
+C490129,2009-12-03 18:26:00,15482,M,Manual,-1,1998.49,-1998.49,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+491176,2009-12-10 11:50:00,13091,M,Manual,1,1213.02,1213.02,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C494477,2010-01-14 15:40:00,,M,Manual,-1,1747.62,-1747.62,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C495234,2010-01-22 09:39:00,14156,M,Manual,-1,1193.89,-1193.89,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+495235,2010-01-22 09:40:00,14156,M,Manual,1,1193.89,1193.89,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+496115,2010-01-29 11:04:00,17949,M,Manual,1,8985.6,8985.6,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C496116,2010-01-29 11:05:00,17949,M,Manual,-1,8985.6,-8985.6,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C496118,2010-01-29 11:06:00,17940,M,Manual,-1,1065.54,-1065.54,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C497951,2010-02-15 12:29:00,12380,M,Manual,-1,1508.65,-1508.65,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+497952,2010-02-15 12:31:00,12380,M,Manual,1,1508.65,1508.65,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C499376,2010-02-26 11:58:00,,M,Manual,-1,1466.23,-1466.23,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C501751,2010-03-19 11:30:00,15760,M,Manual,-1,6958.17,-6958.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+501766,2010-03-19 11:35:00,15760,M,Manual,1,6958.17,6958.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+501768,2010-03-19 11:45:00,15760,M,Manual,1,6958.17,6958.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C501769,2010-03-19 11:49:00,15760,M,Manual,-1,6958.17,-6958.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C501771,2010-03-19 11:53:00,15760,M,Manual,-1,5795.87,-5795.87,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+501772,2010-03-19 11:56:00,,M,Manual,1,5795.87,5795.87,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C502262,2010-03-23 15:20:00,12918,M,Manual,-1,10953.5,-10953.5,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+502263,2010-03-23 15:22:00,12918,M,Manual,1,10953.5,10953.5,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C502264,2010-03-23 15:24:00,12918,M,Manual,-1,10953.5,-10953.5,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+502265,2010-03-23 15:28:00,,M,Manual,1,10953.5,10953.5,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C502270,2010-03-23 15:37:00,16669,M,Manual,-1,1144.73,-1144.73,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+502271,2010-03-23 15:39:00,,M,Manual,1,1144.73,1144.73,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C502571,2010-03-25 12:23:00,15896,M,Manual,-1,1899.67,-1899.67,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C502576,2010-03-25 12:28:00,13100,M,Manual,-1,1598.67,-1598.67,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+502582,2010-03-25 12:35:00,,M,Manual,1,1899.67,1899.67,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+502589,2010-03-25 12:51:00,,M,Manual,1,1598.67,1598.67,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C502629,2010-03-25 15:39:00,13401,M,Manual,-1,1834.14,-1834.14,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+502631,2010-03-25 15:41:00,,M,Manual,1,1834.14,1834.14,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C504637,2010-04-15 14:07:00,17017,M,Manual,-1,5843.7,-5843.7,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+504639,2010-04-15 14:12:00,,M,Manual,1,5843.7,5843.7,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C504666,2010-04-15 15:04:00,17013,M,Manual,-1,2451.26,-2451.26,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+504667,2010-04-15 15:07:00,,M,Manual,1,2451.26,2451.26,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C505145,2010-04-20 11:25:00,16151,M,Manual,-1,4217.59,-4217.59,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+505150,2010-04-20 11:40:00,,M,Manual,1,4217.59,4217.59,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C505490,2010-04-22 12:55:00,15849,M,Manual,-1,5876.34,-5876.34,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+505505,2010-04-22 14:09:00,,M,Manual,1,5876.34,5876.34,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C505678,2010-04-23 15:45:00,,M,Manual,-1,1075.63,-1075.63,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C510039,2010-05-26 15:48:00,,M,Manual,-1,2396.61,-2396.61,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+510041,2010-05-26 15:56:00,,M,Manual,1,2396.61,2396.61,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C511999,2010-06-11 15:44:00,14255,M,Manual,-1,1000.63,-1000.63,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+512002,2010-06-11 15:54:00,14255,M,Manual,1,1000.63,1000.63,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C512429,2010-06-15 15:05:00,,M,Manual,-1,1018.58,-1018.58,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C512752,2010-06-17 15:23:00,18023,M,Manual,-1,3248.86,-3248.86,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+512754,2010-06-17 15:26:00,,M,Manual,1,3248.86,3248.86,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C512758,2010-06-17 15:49:00,16981,M,Manual,-1,4620.86,-4620.86,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+512759,2010-06-17 15:51:00,,M,Manual,1,4620.86,4620.86,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C512770,2010-06-17 16:52:00,17399,M,Manual,-1,25111.09,-25111.09,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+512771,2010-06-17 16:53:00,,M,Manual,1,25111.09,25111.09,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+513450,2010-06-24 15:03:00,,M,Manual,1,1549.66,1549.66,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C515014,2010-07-07 16:32:00,15581,M,Manual,-1,1588.51,-1588.51,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C515620,2010-07-14 09:35:00,16320,M,Manual,-1,1189.94,-1189.94,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C515886,2010-07-15 12:04:00,18102,M,Manual,-1,3580.8,-3580.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C517480,2010-07-29 12:24:00,14028,M,Manual,-1,3610.5,-3610.5,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+517483,2010-07-29 12:29:00,12737,M,Manual,1,3610.5,3610.5,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+517814,2010-08-02 11:44:00,,M,Manual,1,1870.17,1870.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C518780,2010-08-11 16:29:00,,M,Manual,-1,1883.65,-1883.65,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+518781,2010-08-11 16:30:00,,M,Manual,1,1883.65,1883.65,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C518906,2010-08-12 14:30:00,,M,Manual,-1,1016.79,-1016.79,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+520681,2010-08-27 15:28:00,,M,Manual,1,2197.45,2197.45,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+520750,2010-08-31 11:04:00,15480,M,Manual,1,1868.56,1868.56,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C520749,2010-08-31 11:04:00,15480,M,Manual,-1,1868.56,-1868.56,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C521041,2010-09-02 09:31:00,12589,M,Manual,-1,1055.75,-1055.75,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+521097,2010-09-02 10:37:00,12589,M,Manual,1,1055.75,1055.75,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C522793,2010-09-16 14:53:00,14063,M,Manual,-1,10468.8,-10468.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C522795,2010-09-16 15:09:00,14063,M,Manual,-1,2769.9,-2769.9,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+522796,2010-09-16 15:12:00,,M,Manual,1,10468.8,10468.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+522798,2010-09-16 15:14:00,,M,Manual,1,2769.9,2769.9,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C523880,2010-09-24 13:42:00,14802,M,Manual,-1,1343.44,-1343.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+523881,2010-09-24 13:45:00,,M,Manual,1,1343.44,1343.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+524159,2010-09-27 16:12:00,14063,M,Manual,1,10468.8,10468.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C524161,2010-09-27 16:16:00,,M,Manual,-1,10468.8,-10468.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+524162,2010-09-27 16:18:00,14063,M,Manual,1,2769.9,2769.9,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C524165,2010-09-27 16:21:00,,M,Manual,-1,2769.9,-2769.9,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+524175,2010-09-27 16:32:00,14802,M,Manual,1,1343.44,1343.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C524177,2010-09-27 16:36:00,,M,Manual,-1,1343.44,-1343.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C524709,2010-09-30 12:43:00,14156,M,Manual,-1,2545.85,-2545.85,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+524711,2010-09-30 12:46:00,,M,Manual,1,2545.85,2545.85,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C524713,2010-09-30 12:48:00,,M,Manual,-1,2545.85,-2545.85,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+524714,2010-09-30 12:51:00,,M,Manual,1,2545.85,2545.85,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C525398,2010-10-05 11:47:00,14063,M,Manual,-1,10468.8,-10468.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+525399,2010-10-05 11:49:00,,M,Manual,1,10468.8,10468.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C525400,2010-10-05 11:52:00,14063,M,Manual,-1,2769.9,-2769.9,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+525403,2010-10-05 11:53:00,,M,Manual,1,2769.9,2769.9,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C525462,2010-10-05 14:49:00,14802,M,Manual,-1,1343.44,-1343.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+525465,2010-10-05 14:52:00,,M,Manual,1,1343.44,1343.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C525470,2010-10-05 15:12:00,15413,M,Manual,-1,7044.79,-7044.79,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C525471,2010-10-05 15:15:00,15413,M,Manual,-1,2285.31,-2285.31,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+525473,2010-10-05 15:16:00,,M,Manual,1,7044.79,7044.79,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+525475,2010-10-05 15:17:00,,M,Manual,1,2285.31,2285.31,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+525498,2010-10-05 16:47:00,14156,M,Manual,1,2545.85,2545.85,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C525499,2010-10-05 16:49:00,,M,Manual,-1,2545.85,-2545.85,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C525502,2010-10-05 16:55:00,14156,M,Manual,-1,2366.4,-2366.4,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+525503,2010-10-05 16:57:00,,M,Manual,1,2366.4,2366.4,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C526855,2010-10-13 12:55:00,15202,M,Manual,-1,1108.44,-1108.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+526856,2010-10-13 12:57:00,,M,Manual,1,1108.44,1108.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C526858,2010-10-13 13:01:00,15202,M,Manual,-1,2667.88,-2667.88,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+526860,2010-10-13 13:02:00,,M,Manual,1,2667.88,2667.88,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+527257,2010-10-15 12:39:00,15202,M,Manual,1,1108.44,1108.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+527258,2010-10-15 12:40:00,15202,M,Manual,1,2667.88,2667.88,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C527259,2010-10-15 12:41:00,,M,Manual,-1,1108.44,-1108.44,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C527260,2010-10-15 12:42:00,,M,Manual,-1,2667.88,-2667.88,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C527269,2010-10-15 13:03:00,15202,M,Manual,-1,2225.17,-2225.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+527271,2010-10-15 13:05:00,15202,M,Manual,1,2225.17,2225.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C527272,2010-10-15 13:09:00,15202,M,Manual,-1,2225.17,-2225.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+527273,2010-10-15 13:10:00,,M,Manual,1,2225.71,2225.71,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C529353,2010-10-28 09:41:00,14156,M,Manual,-1,2736.16,-2736.16,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C529354,2010-10-28 09:43:00,14156,M,Manual,-1,1155.6,-1155.6,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+529356,2010-10-28 09:44:00,14156,M,Manual,1,2736.16,2736.16,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+529357,2010-10-28 09:45:00,14156,M,Manual,1,1155.6,1155.6,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+529998,2010-11-01 09:09:00,,M,Manual,1,1435.29,1435.29,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C529999,2010-11-01 09:11:00,,M,Manual,-1,1435.29,-1435.29,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C538682,2010-12-13 17:14:00,,M,Manual,-1,1130.9,-1130.9,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+539856,2010-12-22 14:41:00,,M,Manual,1,1298.4,1298.4,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C540271,2011-01-06 11:51:00,12503,M,Manual,-1,1126.0,-1126.0,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C541651,2011-01-20 11:48:00,,M,Manual,-1,1283.8,-1283.8,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C542348,2011-01-27 12:09:00,12539,M,Manual,-1,1715.85,-1715.85,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C544047,2011-02-15 12:36:00,,M,Manual,-1,1435.79,-1435.79,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C546325,2011-03-11 10:15:00,14911,M,Manual,-1,1687.17,-1687.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C546327,2011-03-11 10:18:00,14911,M,Manual,-1,1687.17,-1687.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+546328,2011-03-11 10:19:00,14911,M,Manual,1,1687.17,1687.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+546329,2011-03-11 10:22:00,14911,M,Manual,1,1687.17,1687.17,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C546557,2011-03-15 09:44:00,,M,Manual,-1,2583.76,-2583.76,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+546558,2011-03-15 09:50:00,,M,Manual,1,2583.76,2583.76,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C547899,2011-03-28 11:51:00,,M,Manual,-1,1486.12,-1486.12,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+548813,2011-04-04 13:03:00,12744,M,Manual,1,2382.92,2382.92,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+548813,2011-04-04 13:03:00,12744,M,Manual,1,1252.95,1252.95,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+548820,2011-04-04 13:04:00,12744,M,Manual,1,2053.07,2053.07,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C548830,2011-04-04 13:08:00,12744,M,Manual,-1,2382.92,-2382.92,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C548830,2011-04-04 13:08:00,12744,M,Manual,-1,1252.95,-1252.95,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C548834,2011-04-04 13:09:00,12744,M,Manual,-1,2053.07,-2053.07,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+548913,2011-04-05 09:45:00,12669,M,Manual,1,1136.3,1136.3,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C548914,2011-04-05 09:46:00,12669,M,Manual,-1,1136.3,-1136.3,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+549468,2011-04-08 14:27:00,17940,M,Manual,1,1867.86,1867.86,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C551699,2011-05-03 14:12:00,16029,M,Manual,-1,6930.0,-6930.0,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C554154,2011-05-23 11:24:00,12757,M,Manual,-1,1241.98,-1241.98,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+554155,2011-05-23 11:26:00,12757,M,Manual,1,1241.98,1241.98,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+554301,2011-05-23 14:46:00,12757,M,Manual,1,1241.98,1241.98,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C554302,2011-05-23 14:50:00,12757,M,Manual,-1,1241.98,-1241.98,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C556445,2011-06-10 15:31:00,15098,M,Manual,-1,38970.0,-38970.0,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+557377,2011-06-20 11:00:00,,M,Manual,1,1917.0,1917.0,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+557377,2011-06-20 11:00:00,,M,Manual,1,1216.12,1216.12,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C557381,2011-06-20 11:01:00,,M,Manual,-1,1216.12,-1216.12,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C557387,2011-06-20 11:02:00,,M,Manual,-1,1917.0,-1917.0,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C560372,2011-07-18 12:26:00,17448,M,Manual,-1,4287.63,-4287.63,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+560373,2011-07-18 12:30:00,,M,Manual,1,4287.63,4287.63,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C560420,2011-07-18 15:11:00,15369,M,Manual,-1,1592.49,-1592.49,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+560421,2011-07-18 15:13:00,,M,Manual,1,1592.49,1592.49,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C560647,2011-07-20 11:31:00,18102,M,Manual,-1,3060.6,-3060.6,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C562647,2011-08-08 12:56:00,15502,M,Manual,-1,3155.95,-3155.95,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C562938,2011-08-10 17:14:00,14156,M,Manual,-1,1121.18,-1121.18,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+562946,2011-08-11 09:38:00,15581,M,Manual,1,2500.0,2500.0,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C566925,2011-09-15 15:18:00,12748,M,Manual,-1,1829.84,-1829.84,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+566927,2011-09-15 15:20:00,17846,M,Manual,1,2033.1,2033.1,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C567130,2011-09-16 14:11:00,,M,Manual,-1,1039.73,-1039.73,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C567352,2011-09-19 16:13:00,,M,Manual,-1,2653.95,-2653.95,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+567353,2011-09-19 16:14:00,,M,Manual,1,2653.95,2653.95,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+569382,2011-10-03 16:44:00,15502,M,Manual,1,3155.95,3155.95,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C571750,2011-10-19 11:16:00,12744,M,Manual,-1,3949.32,-3949.32,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C571750,2011-10-19 11:16:00,12744,M,Manual,-1,2118.74,-2118.74,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+571751,2011-10-19 11:18:00,12744,M,Manual,1,3949.32,3949.32,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+571751,2011-10-19 11:18:00,12744,M,Manual,1,2118.74,2118.74,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+573077,2011-10-27 14:13:00,12536,M,Manual,1,4161.06,4161.06,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C573079,2011-10-27 14:15:00,12536,M,Manual,-2,4161.06,-8322.12,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+573080,2011-10-27 14:20:00,12536,M,Manual,1,4161.06,4161.06,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+C577348,2011-11-18 15:30:00,,M,Manual,-1,1149.98,-1149.98,"Manual entry (code M) of £1,000 or more",Requires supporting documentation
+A506401,2010-04-29 13:36:00,,B,Adjust bad debt,1,-53594.36,-53594.36,Bad-debt / negative-price adjustment,Write-off entry
+A516228,2010-07-19 11:24:00,,B,Adjust bad debt,1,-44031.79,-44031.79,Bad-debt / negative-price adjustment,Write-off entry
+A528059,2010-10-20 12:04:00,,B,Adjust bad debt,1,-38925.87,-38925.87,Bad-debt / negative-price adjustment,Write-off entry
+A563186,2011-08-12 14:51:00,,B,Adjust bad debt,1,-11062.06,-11062.06,Bad-debt / negative-price adjustment,Write-off entry
+A563187,2011-08-12 14:52:00,,B,Adjust bad debt,1,-11062.06,-11062.06,Bad-debt / negative-price adjustment,Write-off entry
+556444,2011-06-10 15:28:00,15098,22502,PICNIC BASKET WICKER 60 PIECES,60,649.5,38970.0,Unit price 5x above / below product median,Median price 5.95
+509472,2010-05-24 11:11:00,18052,84509F,SET OF 4 NEW ENGLAND PLACEMATS,2664,0.75,1998.0,Unit price 5x above / below product median,Median price 3.75
+497946,2010-02-15 11:57:00,13902,37410,BLACK AND WHITE PAISLEY FLOWER MUG,19152,0.1,1915.2,Unit price 5x above / below product median,Median price 1.25
+524174,2010-09-27 16:30:00,13687,85184D,S/4 BLUE ROUND DECOUPAGE BOXES,3936,0.42,1653.12,Unit price 5x above / below product median,Median price 2.95
+518505,2010-08-09 13:10:00,14277,85184D,S/4 BLUE ROUND DECOUPAGE BOXES,3936,0.42,1653.12,Unit price 5x above / below product median,Median price 2.95
+501534,2010-03-17 13:09:00,13902,21099,SET/6 STRAWBERRY PAPER CUPS,12960,0.1,1296.0,Unit price 5x above / below product median,Median price 0.65
+501534,2010-03-17 13:09:00,13902,21091,SET/6 WOODLAND PAPER PLATES,12960,0.1,1296.0,Unit price 5x above / below product median,Median price 0.85
+501534,2010-03-17 13:09:00,13902,21085,SET/6 WOODLAND PAPER CUPS,12744,0.1,1274.4,Unit price 5x above / below product median,Median price 0.65
+507637,2010-05-10 14:55:00,,84016,FLAG OF ST GEORGE CAR FLAG,1,1157.15,1157.15,Unit price 5x above / below product median,Median price 0.42
+495194,2010-01-21 15:11:00,13902,20993,JAZZ HEARTS MEMO PAD,9312,0.1,931.2,Unit price 5x above / below product median,Median price 0.85
+518505,2010-08-09 13:10:00,14277,21096,SET/6 FRUIT SALAD  PAPER PLATES,7008,0.13,911.0400000000001,Unit price 5x above / below product median,Median price 0.83
+524174,2010-09-27 16:30:00,13687,21096,SET/6 FRUIT SALAD  PAPER PLATES,7008,0.13,911.0400000000001,Unit price 5x above / below product median,Median price 0.83
+502451,2010-03-24 14:14:00,,84016,FLAG OF ST GEORGE CAR FLAG,1,867.79,867.79,Unit price 5x above / below product median,Median price 0.42
+497946,2010-02-15 11:57:00,13902,47503K,ASSORTED FLORAL SECATEURS,2880,0.3,864.0,Unit price 5x above / below product median,Median price 1.95
+495194,2010-01-21 15:11:00,13902,20991,JAZZ HEARTS MAGNETIC MEMO PAD,6768,0.1,676.8000000000001,Unit price 5x above / below product median,Median price 0.97
+556446,2011-06-10 15:33:00,15098,22502,PICNIC BASKET WICKER 60 PIECES,1,649.5,649.5,Unit price 5x above / below product median,Median price 5.95
+497946,2010-02-15 11:57:00,13902,20729,RED SPOTTY CANDY BAG,4200,0.15,630.0,Unit price 5x above / below product median,Median price 1.25
+497946,2010-02-15 11:57:00,13902,47504E,ENGLISH ROSE SCISSORS,4176,0.15,626.4,Unit price 5x above / below product median,Median price 1.25
+509472,2010-05-24 11:11:00,18052,84815,SET OF 3 DANISH ROSE PLANTERS,808,0.75,606.0,Unit price 5x above / below product median,Median price 4.25
+495194,2010-01-21 15:11:00,13902,37410,BLACK AND WHITE PAISLEY FLOWER MUG,6012,0.1,601.2,Unit price 5x above / below product median,Median price 1.25
+518505,2010-08-09 13:10:00,14277,85160A,WHITE BIRD GARDEN DESIGN MUG,4320,0.13,561.6,Unit price 5x above / below product median,Median price 1.25
+524174,2010-09-27 16:30:00,13687,85160A,WHITE BIRD GARDEN DESIGN MUG,4320,0.13,561.6,Unit price 5x above / below product median,Median price 1.25
+509472,2010-05-24 11:11:00,18052,21414,SCALLOP SHELL SOAP DISH,1500,0.36,540.0,Unit price 5x above / below product median,Median price 2.1
+495194,2010-01-21 15:11:00,13902,20756,GREEN FERN POCKET BOOK,5280,0.1,528.0,Unit price 5x above / below product median,Median price 0.85
+495194,2010-01-21 15:11:00,13902,20759,CHRYSANTHEMUM POCKET BOOK ,5280,0.1,528.0,Unit price 5x above / below product median,Median price 0.85
+524174,2010-09-27 16:30:00,13687,21082,SET/20 FRUIT SALAD PAPER NAPKINS ,3072,0.17,522.24,Unit price 5x above / below product median,Median price 0.85
+518505,2010-08-09 13:10:00,14277,21082,SET/20 FRUIT SALAD PAPER NAPKINS ,3072,0.17,522.24,Unit price 5x above / below product median,Median price 0.85
+497946,2010-02-15 11:57:00,13902,20775,DAISY NOTEBOOK ,3360,0.15,504.0,Unit price 5x above / below product median,Median price 1.65
+497946,2010-02-15 11:57:00,13902,20778,GARDEN PATH NOTEBOOK ,3360,0.15,504.0,Unit price 5x above / below product median,Median price 1.65
+524174,2010-09-27 16:30:00,13687,37340,MULTICOLOUR SPRING FLOWER MUG,4992,0.1,499.20000000000005,Unit price 5x above / below product median,Median price 0.85
+518505,2010-08-09 13:10:00,14277,37340,MULTICOLOUR SPRING FLOWER MUG,4992,0.1,499.20000000000005,Unit price 5x above / below product median,Median price 0.85
+495194,2010-01-21 15:11:00,13902,20758,ABSTRACT CIRCLES POCKET BOOK,4800,0.1,480.0,Unit price 5x above / below product median,Median price 0.85
+497946,2010-02-15 11:57:00,13902,20774,GREEN FERN NOTEBOOK,3200,0.15,480.0,Unit price 5x above / below product median,Median price 1.65
+497946,2010-02-15 11:57:00,13902,20777,CHRYSANTHEMUM NOTEBOOK,3200,0.15,480.0,Unit price 5x above / below product median,Median price 1.65
+495194,2010-01-21 15:11:00,13902,20757,RED DAISY POCKET BOOK ,4800,0.1,480.0,Unit price 5x above / below product median,Median price 0.85
+518505,2010-08-09 13:10:00,14277,21392,RED SPOTTY PUDDING BOWL,3648,0.13,474.24,Unit price 5x above / below product median,Median price 2.1
+524174,2010-09-27 16:30:00,13687,21392,RED POLKADOT PUDDING BOWL,3648,0.13,474.24,Unit price 5x above / below product median,Median price 2.1
+497946,2010-02-15 11:57:00,13902,20776,ABSTRACT CIRCLES NOTEBOOK,3040,0.15,456.0,Unit price 5x above / below product median,Median price 1.65
+497946,2010-02-15 11:57:00,13902,20773,BLUE PAISLEY NOTEBOOK,3040,0.15,456.0,Unit price 5x above / below product median,Median price 1.65
+524174,2010-09-27 16:30:00,13687,85006,SET 4 NURSERY DES ROUND BOXES,1440,0.31,446.4,Unit price 5x above / below product median,Median price 2.95
+518505,2010-08-09 13:10:00,14277,85006,SET 4 NURSERY DES ROUND BOXES,1440,0.31,446.4,Unit price 5x above / below product median,Median price 2.95
+495804,2010-01-26 17:48:00,,85172,HYACINTH BULB T-LIGHT CANDLES,35,12.72,445.20000000000005,Unit price 5x above / below product median,Median price 0.42
+495194,2010-01-21 15:11:00,13902,20755,BLUE PAISLEY POCKET BOOK,4320,0.1,432.0,Unit price 5x above / below product median,Median price 0.85
+497946,2010-02-15 11:57:00,13902,20760,GARDEN PATH POCKET BOOK,4320,0.1,432.0,Unit price 5x above / below product median,Median price 0.85
+518505,2010-08-09 13:10:00,14277,16047,POP ART PEN CASE & PENS,5184,0.08,414.72,Unit price 5x above / below product median,Median price 0.85
+524174,2010-09-27 16:30:00,13687,16047,POP ART PEN CASE & PENS,5184,0.08,414.72,Unit price 5x above / below product median,Median price 0.85
+506571,2010-04-30 13:04:00,,84016,FLAG OF ST GEORGE CAR FLAG,1,408.4,408.4,Unit price 5x above / below product median,Median price 0.42
+524174,2010-09-27 16:30:00,13687,21279,VINTAGE KITCHEN PRINT FRUITS,1632,0.25,408.0,Unit price 5x above / below product median,Median price 2.55
+518505,2010-08-09 13:10:00,14277,21279,VINTAGE KITCHEN PRINT FRUITS,1632,0.25,408.0,Unit price 5x above / below product median,Median price 2.55
+497946,2010-02-15 11:57:00,13902,20731,POSY CANDY BAG,2700,0.15,405.0,Unit price 5x above / below product median,Median price 1.25
+493819,2010-01-07 12:34:00,14156,21912,VINTAGE SNAKES & LADDERS,216,3.39,43555.1,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+494243,2010-01-12 15:57:00,18102,84925F,PSYCHEDELIC WALL THERMOMETER,200,1.7,18532.3,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+495591,2010-01-26 10:25:00,14646,21250,SET OF SKULL WALL STICKERS,12,2.95,18570.88,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+503061,2010-03-29 16:47:00,,22441,GROW YOUR OWN BASIL IN ENAMEL MUG,23,4.95,22853.77,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+515187,2010-07-09 09:46:00,14156,22138,BAKING SET 9 PIECE RETROSPOT ,324,4.25,17995.88,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+515944,2010-07-15 15:29:00,18102,48111,DOORMAT 3 SMILEY CATS,300,4.58,22863.36,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+517731,2010-08-01 13:31:00,18102,48194,DOORMAT HEARTS,300,4.58,21984.0,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+524181,2010-09-27 16:59:00,17450,22357,KINGS CHOICE BISCUIT TIN,704,4.56,33167.8,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+526934,2010-10-14 09:46:00,18102,84839,SWEETHEART KEY CABINET,200,3.88,26007.08,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+531516,2010-11-08 16:45:00,,22747,POPPY'S PLAYHOUSE BATHROOM,41,4.95,45332.97,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+531866,2010-11-10 11:28:00,18102,85068,CREAM SWEETHEART SHELF + HOOKS,169,5.37,18122.17,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+533027,2010-11-15 16:02:00,,22747,POPPY'S PLAYHOUSE BATHROOM,27,4.95,49844.990000000005,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+539750,2010-12-21 15:40:00,,22110,BIRD HOUSE HOT WATER BOTTLE,49,7.62,18745.86,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+548203,2011-03-29 16:40:00,,22979,PANTRY WASHING UP BRUSH,74,3.95,21389.6,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+550461,2011-04-18 13:20:00,15749,85123A,WHITE HANGING HEART T-LIGHT HOLDER,1930,2.4,21535.9,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+556917,2011-06-15 13:37:00,12415,21992,VINTAGE PAISLEY STATIONERY SET,12,1.25,22775.93,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+562439,2011-08-04 18:06:00,12931,21915,RED  HARMONICA IN BOX ,240,1.06,16873.95,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+563076,2011-08-11 16:12:00,14646,22795,SWEETHEART RECIPE BOOK STAND,16,5.95,19150.66,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+563614,2011-08-18 08:51:00,12415,22946,WOODEN ADVENT CALENDAR CREAM,60,12.75,21706.44,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+567381,2011-09-20 10:12:00,17450,21876,POTTERING MUG,624,1.48,22104.8,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+567423,2011-09-20 11:05:00,17450,22666,RECIPE BOX PANTRY YELLOW DESIGN,124,3.2,27872.8,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+572035,2011-10-20 12:03:00,14646,23110,PARISIENNE KEY CABINET ,32,4.95,20277.92,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+572209,2011-10-21 12:08:00,18102,23556,LANDMARK FRAME COVENT GARDEN ,300,10.95,22206.0,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+574941,2011-11-07 17:42:00,,23582,VINTAGE DOILY JUMBO BAG RED ,147,4.95,52940.94,Invoice total is a statistical outlier (log-IQR x3),Invoice net total
+576365,2011-11-14 17:55:00,,22745,POPPY'S PLAYHOUSE BEDROOM ,41,4.95,50653.91,Invoice total is a statistical outlier (log-IQR x3),Invoice net total

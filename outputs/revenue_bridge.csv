@@ -1,0 +1,7 @@
+index,Bridge item,Value_GBP
+0,Net revenue per ledger,18855160.128
+1,"Remove: non-merchandise lines (postage, fees, manual entries, vouchers, other codes), net of matched credits",-723690.817
+2,Add back: credit notes with no identifiable original sale (not netted in the analysis base),680378.23
+3,Add back: bad-debt / negative-price adjustments,158676.13999999998
+4,Remove: price difference between credit notes and the original sale price,-58257.85099999991
+5,Net merchandise sales (analysis base),18912265.83
